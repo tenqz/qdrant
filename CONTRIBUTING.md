@@ -145,7 +145,7 @@ Refs #42
 - **Never commit** secrets/keys/passwords
 - Use **environment variables** and local configs outside the repo
 - Add sensitive files to `.gitignore`
-- Report security issues privately to: smmartbiz@gmail.com
+- Report security issues privately to: opatsay@gmail.com
 
 ## Documentation
 
@@ -159,7 +159,7 @@ Refs #42
 - **Questions:** Open a discussion on GitHub
 - **Bugs:** Open an issue with reproduction steps
 - **Features:** Open an issue to discuss before implementing
-- **Security:** Email smmartbiz@gmail.com privately
+- **Security:** Email opatsay@gmail.com privately
 
 ## Code of Conduct
 
