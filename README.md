@@ -15,6 +15,23 @@
 <a href="https://packagist.org/packages/tenqz/qdrant"><img src="https://img.shields.io/packagist/l/tenqz/qdrant" alt="License"></a>
 </p>
 
+## Try it in the terminal
+
+Start an empty Qdrant instance in one terminal. Press Ctrl+C when finished.
+
+```bash
+docker run --rm -p 127.0.0.1:6333:6333 qdrant/qdrant:v1.13.6
+```
+
+In another terminal, run the following from the project root. The example creates and deletes `test_collection`, and the output ranks the three closest city vectors.
+
+```bash
+composer dump-autoload --no-dev
+php examples/basicUsage.php | grep -A3 'Top 3 similar cities'
+```
+
+![Qdrant ranks three cities by vector similarity and prints their scores](docs/assets/demo.gif)
+
 ## 📖 About
 
 Qdrant PHP Client is a simple and easy library for working with [Qdrant](https://qdrant.tech/) vector database. It helps you store and search vectors (embeddings) for AI and machine learning applications.
