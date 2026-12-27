@@ -203,8 +203,8 @@ MIT License. See [LICENSE](LICENSE) for details.
 
 ## 📞 Contact
 
-**Author:** Oleg Patsay  
-**Email:** opatsay@gmail.com  
+[Oleg Patsay](https://opatsay.com/) · [opatsay@gmail.com](mailto:opatsay@gmail.com)
+
 **GitHub:** [tenqz/qdrant](https://github.com/tenqz/qdrant)
 
 ---
