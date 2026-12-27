@@ -187,7 +187,7 @@ MIT License. See [LICENSE](LICENSE) for details.
 ## 📞 Contact
 
 **Author:** Oleg Patsay  
-**Email:** smmartbiz@gmail.com  
+**Email:** opatsay@gmail.com  
 **GitHub:** [tenqz/qdrant](https://github.com/tenqz/qdrant)
 
 ---
